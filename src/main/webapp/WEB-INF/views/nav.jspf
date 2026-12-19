@@ -1,0 +1,9 @@
+<header class="site-header">
+    <h1 class="brand">Movie Catalogue</h1>
+    <nav class="nav">
+        <a href="${pageContext.request.contextPath}/">Home</a>
+        <a href="${pageContext.request.contextPath}/movies">Movies</a>
+        <a href="${pageContext.request.contextPath}/movies/new">Add Movie</a>
+        <a href="${pageContext.request.contextPath}/about">About Us</a>
+    </nav>
+</header>
